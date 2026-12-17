@@ -4,5 +4,5 @@ _pycache_/
 dist/
 build/
 save.json
-save_3d_world.json
+save_4d_world.json
 save_pixel_hd.json
